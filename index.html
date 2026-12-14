@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>To My Forever Person — Shivangi & Ayush ❤️</title>
+  <title>Ten Months, A Thousand Little Reasons — Shivangi & Ayush ❤️</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
@@ -424,7 +424,7 @@
       transform: translate(-50%, -50%);
       width: 260px;
       height: 260px;
-      background: radial-gradient(circle, rgba(157, 116, 201, 0.25) 0%, rgba(24DFBFF, 0.2) 50%, transparent 70%);
+      background: radial-gradient(circle, rgba(157, 116, 201, 0.25) 0%, rgba(212, 175, 55, 0.16) 50%, transparent 70%);
       border-radius: 50%;
       filter: blur(20px);
       z-index: 0;
@@ -1006,7 +1006,7 @@
       max-width: 500px;
       margin: 0 auto;
       padding: 36px;
-      background: linear-gradient(135deg, rgba(235, 228, 255, 0.8), rgba(24DFBFF, 0.8));
+      background: linear-gradient(135deg, rgba(235, 228, 255, 0.8), rgba(247, 231, 169, 0.35));
       border-radius: 28px;
       border: 1px solid rgba(157, 116, 201, 0.25);
       box-shadow: var(--glass-shadow);
@@ -1244,9 +1244,112 @@
         font-size: 0.65rem;
       }
     }
+
+    /* 10th-month edition: cinematic polish and mobile refinements */
+    :root { --color-midnight: #241331; --color-champagne: #E8D49A; }
+    .scroll-progress { position:fixed; top:0; left:0; height:3px; width:0; z-index:300; background:linear-gradient(90deg,#9D74C9,#D4AF37); box-shadow:0 0 12px rgba(212,175,55,.5); }
+    .hero-title span.glow-text { background-image:linear-gradient(110deg,#4A2B68,#9D74C9 35%,#D4AF37 65%,#6A4C9C); background-size:200% auto; animation:titleShine 7s linear infinite; }
+    @keyframes titleShine { to { background-position:200% center; } }
+    .anniversary-ribbon { display:inline-flex; align-items:center; gap:10px; margin:0 auto 26px; padding:9px 17px; border:1px solid rgba(212,175,55,.42); border-radius:999px; color:#76552A; background:rgba(255,250,232,.8); font-size:.78rem; font-weight:700; letter-spacing:1.1px; text-transform:uppercase; box-shadow:0 8px 22px rgba(212,175,55,.1); }
+    .ten-month-note { max-width:760px; margin:30px auto 0; padding:22px 26px; border-radius:22px; background:rgba(255,255,255,.62); border:1px solid rgba(212,175,55,.28); color:var(--color-text-muted); font-family:'Cormorant Garamond',serif; font-size:1.35rem; line-height:1.65; box-shadow:0 12px 34px rgba(74,43,104,.06); }
+    .chapter-section,.surprise-section { padding-top:48px; }
+    .chapter-card { max-width:900px; margin:0 auto; padding:42px 34px; border-radius:30px; background:linear-gradient(145deg,rgba(255,255,255,.9),rgba(247,231,169,.24)); border:1px solid rgba(212,175,55,.32); box-shadow:0 20px 50px rgba(74,43,104,.09); text-align:center; }
+    .chapter-number { font-family:'Pinyon Script',cursive; font-size:3.2rem; color:var(--color-rose); line-height:1; }
+    .chapter-card h2 { font-size:clamp(1.8rem,4vw,2.6rem); margin:8px 0 12px; }
+    .chapter-card p { max-width:690px; margin:auto; color:var(--color-text-muted); }
+    .month-dots { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin:26px auto 0; }
+    .month-dots span { width:34px; height:34px; display:grid; place-items:center; border-radius:50%; background:#fff; border:1px solid rgba(157,116,201,.28); color:var(--color-rose-deep); font-size:.78rem; font-weight:700; box-shadow:0 4px 12px rgba(74,43,104,.06); }
+    .month-dots span:last-child { background:linear-gradient(135deg,#9D74C9,#4A2B68); color:white; border-color:transparent; box-shadow:0 0 0 5px rgba(157,116,201,.12); }
+    .surprise-card { max-width:720px; margin:auto; text-align:center; padding:42px 28px; border-radius:30px; background:linear-gradient(145deg,#fff,#F5F0FF 65%,#FFF9E8); border:1px solid rgba(157,116,201,.25); box-shadow:0 20px 50px rgba(74,43,104,.1); position:relative; overflow:hidden; }
+    .surprise-card::after { content:'✦'; position:absolute; right:25px; top:12px; font-size:4rem; color:rgba(212,175,55,.25); }
+    .surprise-icon { font-size:3rem; display:block; margin-bottom:12px; animation:floatSlow 4s ease-in-out infinite; }
+    .surprise-card h2 { font-size:clamp(1.6rem,4vw,2.25rem); margin-bottom:10px; }
+    .surprise-card p { color:var(--color-text-muted); margin:0 auto 22px; max-width:540px; }
+    .surprise-reveal { display:none; margin:24px auto 0; max-width:560px; padding:24px; border-radius:18px; background:rgba(235,228,255,.65); border:1px dashed rgba(157,116,201,.5); font-family:'Cormorant Garamond',serif; font-size:1.35rem; line-height:1.7; color:var(--color-rose-deep); animation:fadeInUp .7s both; }
+    .surprise-reveal.show { display:block; }
+    .reveal-on-scroll { opacity:0; transform:translateY(22px); transition:opacity .75s ease,transform .75s cubic-bezier(.16,1,.3,1); }
+    .reveal-on-scroll.is-visible { opacity:1; transform:translateY(0); }
+    button:focus-visible,a:focus-visible,.float-pill:focus-visible { outline:3px solid #D4AF37; outline-offset:4px; }
+    @media(max-width:768px) { section{padding:76px 0;} .container{padding-left:18px;padding-right:18px;} .anniversary-ribbon{font-size:.66rem;letter-spacing:.6px;} .ten-month-note{font-size:1.18rem;padding:18px;} .chapter-card{padding:32px 18px;} .surprise-card{padding:34px 20px;} .letter-body{font-size:1.18rem;} }
+    @media(prefers-reduced-motion:reduce) { *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;} .reveal-on-scroll{opacity:1;transform:none;} }
+
+    /* 10th-month palette: Midnight Romance — burgundy, charcoal & rose gold */
+    :root {
+      --color-bg:#100B10;
+      --color-cream:#21171D;
+      --color-blush:#38202A;
+      --color-blush-dark:#633344;
+      --color-rose:#C77B83;
+      --color-rose-deep:#F0C4B7;
+      --color-lavender:#1B1219;
+      --color-lavender-dark:#4B2B37;
+      --color-lavender-text:#E0A0A0;
+      --color-gold:#D8B56D;
+      --color-gold-light:#F1DCA5;
+      --color-text-main:#F8EDE7;
+      --color-text-muted:#D0BFC0;
+      --color-text-light:#A99196;
+      --glass-bg:rgba(35,22,29,.88);
+      --glass-border:rgba(216,181,109,.24);
+      --glass-shadow:0 18px 42px rgba(0,0,0,.32),0 4px 14px rgba(110,35,55,.12);
+      --color-midnight:#100B10;
+      --color-champagne:#D8B56D;
+    }
+    body {
+      background:radial-gradient(circle at 12% 18%,rgba(111,35,55,.38),transparent 38%),
+                 radial-gradient(circle at 88% 42%,rgba(68,27,43,.42),transparent 42%),
+                 radial-gradient(circle at 35% 85%,rgba(92,39,51,.22),transparent 48%),
+                 #100B10;
+      color:var(--color-text-main);
+    }
+    h1,h2,h3,h4 {color:var(--color-text-main);}
+    .navbar,.time-unit,.locket-card,.universe-card,.growing-container,.quote-banner,
+    .pillar-card,.cheer-box,.letter-paper,.promise-card,.jar-wrapper,.note-card-display,
+    .hug-box,.closing-card,.ten-month-note,.chapter-card,.surprise-card {
+      background-color:#21171D;
+      color:var(--color-text-main);
+      border-color:rgba(216,181,109,.25);
+    }
+    .navbar {background:rgba(25,16,22,.9);}
+    .nav-links a,.nav-brand,.locket-text h4,.universe-card h3,.pillar-card h4,
+    .promise-card h3,.closing-message,.letter-body,.letter-ending,.note-content,
+    .surprise-reveal {color:var(--color-text-main);}
+    .nav-links a:hover {background:#432431;color:#F4D7C8;}
+    .hero-badge,.anniversary-ribbon {background:rgba(75,35,48,.72);color:#F0D6C7;border-color:rgba(216,181,109,.42);}
+    .hero-title span.glow-text {background-image:linear-gradient(110deg,#F0C4B7,#B85D70 38%,#D8B56D 68%,#F5D9C7);}
+    .section-eyebrow,.hero-petnames,.closing-eyebrow,.chapter-number {color:#D99A9A;}
+    .btn-primary,.cheer-btn,.jar-btn,.note-tag {background:linear-gradient(135deg,#A7475D,#5D1F35);color:#FFF7F0;}
+    .btn-secondary,.audio-btn,.letter-btn {background:#2C1B23;color:#F1D7CC;border-color:rgba(216,181,109,.35);}
+    .btn-secondary:hover,.letter-btn:hover {background:#743247;color:#fff;}
+    .locket-icon,.card-icon-box,.promise-seal {background:linear-gradient(135deg,#4A2634,#261720);color:#F3D2C5;border-color:rgba(216,181,109,.3);}
+    .universe-card:hover,.pillar-card:hover,.promise-card:hover {background:#2A1B23;border-color:rgba(216,181,109,.48);}
+    .quote-banner,.cheer-box {background:rgba(45,27,36,.82);}
+    .letter-paper {background-image:radial-gradient(rgba(216,181,109,.16) .75px,transparent .75px);}
+    .letter-highlight-box,.surprise-reveal {background:rgba(100,42,58,.28);border-left-color:#C77B83;color:#F4DCD3;}
+    .letter-stamp {background:#2B1B23;color:#E8C98E;border-color:#C77B83;}
+    .note-card-display {background:#2A1B23;border-color:rgba(216,181,109,.45);}
+    .hug-box {background:linear-gradient(135deg,rgba(91,36,55,.85),rgba(35,22,29,.9));}
+    .hug-btn {background:#2A1B23;color:#F1D7CC;border-color:#C77B83;}
+    .hug-btn:hover {background:#8B344D;color:#fff;}
+    .closing-card,.chapter-card {background:linear-gradient(145deg,rgba(43,27,36,.97),rgba(79,35,49,.86));}
+    .ten-month-note {background:rgba(43,27,36,.82);}
+    .chapter-card {background:linear-gradient(145deg,#2B1B23,#4B2635);}
+    .month-dots span {background:#2B1B23;color:#F0D6C7;border-color:rgba(216,181,109,.3);}
+    .month-dots span:last-child {background:linear-gradient(135deg,#B85D70,#5D1F35);color:#fff;}
+    .surprise-card {background:linear-gradient(145deg,#2B1B23,#492634 65%,#34251F);}
+    .scroll-progress {background:linear-gradient(90deg,#A7475D,#D8B56D);}
+    .toast-popup {background:rgba(18,10,15,.97);border:1px solid rgba(216,181,109,.3);}
+    footer {color:#A99196;border-top-color:rgba(216,181,109,.18);}
+    #ambientCanvas {opacity:.72;}
+    @media(max-width:768px) {
+      .navbar {background:rgba(25,16,22,.94);}
+      .letter-paper {background-color:#21171D;}
+    }
+
   </style>
 </head>
 <body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
   <!-- Ambient Particle & Heart Canvas -->
   <canvas id="ambientCanvas"></canvas>
@@ -1264,6 +1367,7 @@
         <li><a href="#letter">My Letter</a></li>
         <li><a href="#promises">Our Promises</a></li>
         <li><a href="#jar">Love Notes</a></li>
+        <li><a href="#surprise">Surprise</a></li>
       </ul>
       <button class="audio-btn" id="audioToggleBtn" title="Play Sweet Background Melody" aria-label="Toggle Romantic Melody">
         <span id="audioIcon">🎵</span>
@@ -1276,11 +1380,12 @@
     <div class="container">
       <div class="hero-badge">
         <span>✨</span>
-        <span>A Sanctuary of Endless Love & Growth</span>
+        <span>Ten Months of Us · 15 February — 15 December 2026</span>
       </div>
+      <div class="anniversary-ribbon">✧ Our 10th Month Anniversary ✧</div>
 
       <h1 class="hero-title">
-        To My <span class="glow-text">Forever Person</span> ❤️
+        Ten Months of <span class="glow-text">Choosing You</span> ❤️
       </h1>
 
       <div class="hero-petnames">
@@ -1288,7 +1393,7 @@
       </div>
 
       <p class="hero-subtitle" style="margin-bottom: 20px;">
-        A beautiful journey that started on February 15, 2026. Every single second with you is a blessing.
+        Ten months, countless little moments, and one heart that keeps finding its way back to you. Happy 10 months, my love.
       </p>
 
       <!-- Live Counter Box -->
@@ -1339,6 +1444,7 @@
           </div>
         </div>
       </div>
+      <p class="ten-month-note">“Ten months ago, we began writing a little story. I don't know every page that life has planned for us, but I know I want to keep turning them with you.”</p>
     </div>
   </section>
 
@@ -1407,6 +1513,18 @@
           </p>
           <span class="card-sparkle-tag">Our forever horizon</span>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our tenth-month milestone -->
+  <section class="chapter-section" id="ten-months">
+    <div class="container">
+      <div class="chapter-card reveal-on-scroll">
+        <div class="chapter-number">A little milestone, a lot of love</div>
+        <h2>Ten Months. Still My Favourite Story.</h2>
+        <p>From February 15 to December 15, 2026 — ten chapters of learning, laughing, growing, and choosing to care. Every month has brought us here, and this one deserves its own little celebration.</p>
+        <div class="month-dots" aria-label="Ten months together"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span><span>09</span><span>10</span></div>
       </div>
     </div>
   </section>
@@ -1511,7 +1629,7 @@
           </div>
 
           <div class="letter-body" id="letterEnding">
-            Thank you for being the sweetest blessing in my life. Thank you for your warmth, your patience, and your beautiful smile that makes my entire world complete. You will always be my Ayush, my safe haven, and my favorite thought.
+            Thank you for being the sweetest blessing in my life. Thank you for your warmth, your patience, and your beautiful smile that makes my entire world complete. You will always be my favourite person, my safe place, and my sweetest thought.
           </div>
 
           <div class="letter-signoff">
@@ -1665,6 +1783,19 @@
     </div>
   </section>
 
+  <!-- A secret little 10-month surprise -->
+  <section class="surprise-section" id="surprise">
+    <div class="container">
+      <div class="surprise-card reveal-on-scroll">
+        <span class="surprise-icon">🎁💜</span>
+        <h2>One Little Surprise, Just for You</h2>
+        <p>There's one more thing I wanted to tell you. Open this when you're ready, my love.</p>
+        <button class="btn-primary" id="surpriseBtn" type="button" onclick="revealSurprise()">Open your surprise <span>✨</span></button>
+        <div class="surprise-reveal" id="surpriseReveal" aria-live="polite">Shivangi, thank you for being part of these ten months. I may not get every moment perfect, but I want to keep learning how to love you better — with patience, honesty, respect, laughter, and little efforts that make you feel cherished. Happy 10 months, Sona. Here's to the memories we've made and all the beautiful ones still waiting for us. ❤️</div>
+      </div>
+    </div>
+  </section>
+
   <!-- Closing Section -->
   <section class="closing-section">
     <div class="container">
@@ -1674,7 +1805,7 @@
           "No matter how much life changes, I hope we never stop finding happiness in each other."
         </h2>
         <p class="closing-subtext">
-          You are my beloved Shivangi, my precious Ayush, my sweetest present, and the most beautiful part of my tomorrow.
+          You are my beloved Shivangi, my sweetest present, and the most beautiful part of my tomorrow.
         </p>
         <div class="closing-heart">💖</div>
       </div>
@@ -1709,43 +1840,31 @@
        0. LIVE RUNNING COUNTER
        ========================================================== */
     function updateCounter() {
-      // Set proposal date to Feb 15, 2026
-      const startDate = new Date('2026-02-15T00:00:00');
+      // Relationship start date: 15 February 2026, local time.
+      const startDate = new Date(2026, 1, 15, 0, 0, 0);
       const now = new Date();
-      
-      let months = (now.getFullYear() - startDate.getFullYear()) * 12 + (now.getMonth() - startDate.getMonth());
-      let days = now.getDate() - startDate.getDate();
-      
-      if (days < 0) {
+      if (now < startDate) {
+        ['c-months','c-days','c-hours','c-minutes','c-seconds'].forEach(id => document.getElementById(id).textContent = '0');
+        return;
+      }
+      let months = (now.getFullYear() - startDate.getFullYear()) * 12 + now.getMonth() - startDate.getMonth();
+      let anchor = new Date(startDate);
+      anchor.setMonth(anchor.getMonth() + months);
+      if (anchor > now) {
         months--;
-        const previousMonthDate = new Date(now.getFullYear(), now.getMonth(), 0);
-        days += previousMonthDate.getDate();
+        anchor = new Date(startDate);
+        anchor.setMonth(anchor.getMonth() + months);
       }
-
-      let hours = now.getHours() - startDate.getHours();
-      if (hours < 0) {
-        days--;
-        hours += 24;
-      }
-
-      let minutes = now.getMinutes() - startDate.getMinutes();
-      if (minutes < 0) {
-        hours--;
-        minutes += 60;
-      }
-
-      let seconds = now.getSeconds() - startDate.getSeconds();
-      if (seconds < 0) {
-        minutes--;
-        seconds += 60;
-      }
-
-      // Update the DOM elements
-      document.getElementById('c-months').innerText = months >= 0 ? months : 0;
-      document.getElementById('c-days').innerText = days >= 0 ? days : 0;
-      document.getElementById('c-hours').innerText = hours >= 0 ? hours : 0;
-      document.getElementById('c-minutes').innerText = minutes >= 0 ? minutes : 0;
-      document.getElementById('c-seconds').innerText = seconds >= 0 ? seconds : 0;
+      let remainder = Math.floor((now - anchor) / 1000);
+      const days = Math.floor(remainder / 86400); remainder %= 86400;
+      const hours = Math.floor(remainder / 3600); remainder %= 3600;
+      const minutes = Math.floor(remainder / 60);
+      const seconds = remainder % 60;
+      document.getElementById('c-months').textContent = months;
+      document.getElementById('c-days').textContent = days;
+      document.getElementById('c-hours').textContent = hours;
+      document.getElementById('c-minutes').textContent = minutes;
+      document.getElementById('c-seconds').textContent = seconds;
     }
 
     // Run the counter immediately and update every second
@@ -1815,7 +1934,7 @@
           ctx.fill();
         } else {
           // Draw a delicate petal
-          ctx.fillStyle = '#EBE4FF';
+          ctx.fillStyle = '#D8B56D';
           ctx.strokeStyle = '#D4C6F0';
           ctx.lineWidth = 1;
           ctx.beginPath();
@@ -1925,7 +2044,7 @@
        4. CHEER PILL GENERATOR (STUDIES & ENCOURAGEMENT)
        ========================================================== */
     const cheers = [
-      "“You are so capable, smart, and wonderful. I believe in you always, Ayush!” 🌟",
+      "“You are so capable, smart, and wonderful. I believe in you always, Shivangi!” 🌟",
       "“Take a deep breath, Shivangi. One step at a time. You’re going to achieve all your dreams!” 🌸",
       "“I'm so proud of how hard you work. Remember to rest your pretty mind, my love.” ☕❤️",
       "“Your focus and determination inspire me every single day. Keep shining!” 🚀",
@@ -2094,6 +2213,30 @@
     }
 
     document.getElementById('audioToggleBtn').addEventListener('click', toggleAudio);
+
+    // 10th-month surprise, reading progress and gentle reveal.
+    function revealSurprise() {
+      const reveal = document.getElementById('surpriseReveal');
+      const button = document.getElementById('surpriseBtn');
+      reveal.classList.add('show');
+      button.textContent = 'A little piece of my heart 💜';
+      button.disabled = true;
+      createHeartBurst({ clientX: window.innerWidth / 2, clientY: window.innerHeight / 2 });
+      showToast('A little surprise, made with love for you. 💌');
+    }
+    const progressBar = document.getElementById('scrollProgress');
+    function updateScrollProgress() {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      progressBar.style.width = (scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', updateScrollProgress, { passive: true });
+    updateScrollProgress();
+    const revealObserver = ('IntersectionObserver' in window) ? new IntersectionObserver(entries => {
+      entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); } });
+    }, { threshold: 0.12 }) : null;
+    document.querySelectorAll('.chapter-card, .surprise-card').forEach(el => {
+      if (revealObserver) revealObserver.observe(el); else el.classList.add('is-visible');
+    });
   </script>
 </body>
 </html>
